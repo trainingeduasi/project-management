@@ -8,5 +8,6 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected title = 'sampleApp';
+  protected title = 'agnular saple app';
+  protected description = 'A simple Angular application to demonstrate routing';
 }
